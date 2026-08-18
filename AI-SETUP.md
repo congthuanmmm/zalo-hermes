@@ -43,7 +43,7 @@ Tóm tắt lại câu trả lời, Group ID đã chọn và chính sách access 
 ## 3. Thiết lập sau khi được xác nhận
 
 1. Tạo profile bằng `hermes profile create <ten-profile> --no-skills`, không clone profile khác.
-2. Cài plugin từ `congthuanmmm/hermes-zalo-personal --enable`, chạy `<profile> zalo-personal install`.
+2. Cài plugin từ `congthuanmmm/zalo-hermes --enable`, chạy `<profile> zalo-personal install`.
 3. Yêu cầu người dùng quét QR bằng `<profile> zalo-personal login`.
 4. Tạo `SOUL.md` từ `examples/SOUL.md.example`, chỉ dùng thông tin người dùng đã xác nhận.
 5. Ghép `examples/config.yaml.example` vào config profile: platform `zalo_personal`, không tool, memory tắt, nhóm/user đúng allowlist, `require_mention` đúng lựa chọn và handoff 86400 giây.

@@ -31,7 +31,7 @@ Lệnh sau dùng `zalo-cskh` là alias Hermes vừa tạo. Nếu chọn tên kh�
 ### 2. Cài plugin và quét QR
 
 ```powershell
-zalo-cskh plugins install congthuanmmm/hermes-zalo-personal --enable
+zalo-cskh plugins install congthuanmmm/zalo-hermes --enable
 zalo-cskh zalo-personal install
 zalo-cskh zalo-personal login
 ```
